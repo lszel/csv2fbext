@@ -10,6 +10,8 @@
   <a href="https://firebirdsql.org"><img src="https://img.shields.io/badge/Firebird-5.0%2B%20ODS%2013.1-orange.svg?logo=firebird&logoColor=white" alt="Firebird 5"></a>
   <img src="https://img.shields.io/badge/Platform-Windows%20%7C%20Linux-blue.svg" alt="Platform">
   <img src="https://img.shields.io/badge/Tests-45%20Passed-brightgreen.svg" alt="Tests">
+  <img src="https://img.shields.io/badge/Input-CSV-008080.svg" alt="Input CSV">
+  <img src="https://img.shields.io/badge/Output-External%20Tables-7446b8.svg" alt="Output External Tables">
 </p>
 
 ---
